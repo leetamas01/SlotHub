@@ -16,7 +16,7 @@
             <form asp-controller="Home" asp-action="Search" method="get" class="d-flex shadow-sm p-2 bg-white rounded-pill">
                 <input type="search" name="searchQuery" class="form-control border-0 rounded-pill px-4"
                        placeholder="Milyen szolgáltatást keresel?" required />
-                <button type="submit" class="btn btn-primary rounded-pill px-4">Keresés</button>
+                <button type="submit" class="btn btn-primary rounded-pill px-4" aria-label="Keresés"><i class="bi bi-search"></i></button>
             </form>
         </div>
     </div>
@@ -29,24 +29,28 @@
         <div class="col-6 col-md-3">
             <a asp-controller="Home" asp-action="Search" asp-route-searchQuery="Fodrászat" class="category-card shadow-sm p-4 d-block text-decoration-none rounded-4 bg-white text-dark hover-shadow">
                 <div class="fs-1 mb-2"></div>
+                <img src="~/logo/fodrasz.png" alt="fodrasz" width="32" height="32" class="me-2" />
                 <div class="category-name fw-semibold">Fodrászat</div>
             </a>
         </div>
         <div class="col-6 col-md-3">
             <a asp-controller="Home" asp-action="Search" asp-route-searchQuery="Masszázs" class="category-card shadow-sm p-4 d-block text-decoration-none rounded-4 bg-white text-dark hover-shadow">
                 <div class="fs-1 mb-2"></div>
+                <img src="~/logo/szepseg.png" alt="masszazs" width="32" height="32" class="me-2" />
                 <div class="category-name fw-semibold">Masszázs</div>
             </a>
         </div>
         <div class="col-6 col-md-3">
             <a asp-controller="Home" asp-action="Search" asp-route-searchQuery="Orvos" class="category-card shadow-sm p-4 d-block text-decoration-none rounded-4 bg-white text-dark hover-shadow">
                 <div class="fs-1 mb-2"></div>
+                <img src="~/logo/orvos.png" alt="orvos" width="32" height="32" class="me-2" />
                 <div class="category-name fw-semibold">Orvos</div>
             </a>
         </div>
         <div class="col-6 col-md-3">
             <a asp-controller="Home" asp-action="Search" asp-route-searchQuery="Fogászat" class="category-card shadow-sm p-4 d-block text-decoration-none rounded-4 bg-white text-dark hover-shadow">
                 <div class="fs-1 mb-2"></div>
+                <img src="~/logo/fog.png" alt="fogaszat" width="32" height="32" class="me-2" />
                 <div class="category-name fw-semibold">Fogászat</div>
             </a>
         </div>
